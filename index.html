@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Memory Game</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <h1> MEMORY CARD GAME</h1>
+
+  <div class="info">
+    <h3>Score: <span id="result">0</span></h3>
+    <h3>Moves: <span id="moves">0</span></h3>
+    <h3>Time: <span id="timer">60</span>s</h3>
+
+    <select id="level">
+      <option value="easy">Easy</option>
+      <option value="medium" selected>Medium</option>
+      <option value="hard">Hard</option>
+    </select>
+  </div>
+
+  <button id="restart">Restart Game</button>
+
+  <!-- 🃏 Game Grid -->
+  <div class="grid"></div>
+
+
+  <!-- 🏆 Leaderboard -->
+  <div class="leaderboard-line"></div>
+
+  <h2>🏆 Leaderboard</h2>
+  <ul id="leaderboard"></ul>
+
+</body>
+
+</html>
